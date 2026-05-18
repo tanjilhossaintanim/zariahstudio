@@ -1,0 +1,1393 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zariah Studio - Premium Luxury Bags in Bangladesh. Elegant vegan and genuine leather bags with Cash on Delivery available nationwide." />
+  <meta name="keywords" content="luxury bags Bangladesh, women's handbags, vegan leather bags, cash on delivery bags" />
+  <meta name="author" content="Zariah Studio" />
+  <title>Zariah Studio | Luxury Bag Collection</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#008bf5',
+            luxuryGreen: '#062b25',
+            gold: '#d6a36d',
+            cream: '#f4eee5'
+          },
+          fontFamily: {
+            hind: ['Hind Siliguri', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background: #041f1b;
+      overflow-x: hidden;
+    }
+
+    .hero-bg {
+      background:
+        linear-gradient(to right, rgba(2, 20, 17, 0.95), rgba(2, 20, 17, 0.7)),
+        url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .gold-gradient {
+      background: linear-gradient(135deg, #d6a36d, #f5d2a2);
+    }
+
+    .section-gradient {
+      background: linear-gradient(135deg, #041f1b 0%, #07352d 50%, #041f1b 100%);
+    }
+
+    .hover-lift {
+      transition: all 0.35s ease;
+    }
+
+    .hover-lift:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 40px rgba(0,0,0,0.25);
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-up.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .lightbox {
+      display: none;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+  </style>
+</head>
+<body class="text-white bg-luxuryGreen">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-lg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 py-4 flex items-center justify-between">
+
+      <div class="flex items-center gap-3">
+        <!-- Replace logo path if needed -->
+        <img src="zariah studio logo(9).png" alt="Zariah Studio" class="w-14 h-14 rounded-full object-cover border border-gold">
+        <div>
+          <h2 class="text-xl font-semibold tracking-[4px]">ZARIAH</h2>
+          <p class="text-gold text-xs tracking-[5px]">STUDIO</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm tracking-wide">
+        <a href="#home" class="hover:text-gold transition">Home</a>
+        <a href="#features" class="hover:text-gold transition">Features</a>
+        <a href="#reviews" class="hover:text-gold transition">Reviews</a>
+        <a href="#faq" class="hover:text-gold transition">FAQ</a>
+        <a href="#order" class="hover:text-gold transition">Order Now</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <button onclick="openModal()" class="hidden md:block px-6 py-3 rounded-full gold-gradient text-black font-semibold hover:scale-105 transition">
+          Buy Now
+        </button>
+
+        <button id="menuBtn" class="md:hidden text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden px-4 pb-6 bg-black/90">
+      <div class="flex flex-col gap-4 text-center">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <button onclick="openModal()" class="gold-gradient text-black py-3 rounded-full font-semibold">
+          Order Now
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero-bg min-h-screen flex items-center pt-28">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+
+      <div class="fade-up">
+        <span class="inline-block px-4 py-2 rounded-full bg-gold/20 border border-gold text-gold mb-6">
+          Limited Luxury Collection
+        </span>
+
+        <h1 class="text-5xl lg:text-7xl font-light leading-tight mb-6">
+          Timeless Style,
+          <span class="text-gold">Made for You.</span>
+        </h1>
+
+        <p class="text-gray-300 text-lg mb-8 max-w-xl">
+          Discover premium handbags crafted for modern women in Bangladesh. Elegant design, durable quality, and nationwide Cash on Delivery.
+        </p>
+
+        <div class="flex items-center gap-4 mb-8 flex-wrap">
+          <div class="glass px-5 py-3 rounded-xl">
+            <span class="line-through text-gray-400">৳ 4,500</span>
+            <span class="text-3xl text-gold font-bold ml-3">৳ 2,950</span>
+          </div>
+
+          <div class="bg-red-500 text-white px-5 py-3 rounded-xl font-semibold animate-pulse">
+            35% OFF Today
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <button onclick="openModal()" class="px-8 py-4 rounded-full gold-gradient text-black font-semibold text-lg hover:scale-105 transition">
+            Order Now
+          </button>
+
+          <a href="#features" class="px-8 py-4 rounded-full border border-white/20 glass hover:bg-white/10 transition text-lg">
+            Explore Features
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 mt-12 text-center">
+          <div>
+            <i class="fa-solid fa-leaf text-gold text-2xl mb-2"></i>
+            <p class="text-sm text-gray-300">Vegan Leather</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-gem text-gold text-2xl mb-2"></i>
+            <p class="text-sm text-gray-300">Premium Quality</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-crown text-gold text-2xl mb-2"></i>
+            <p class="text-sm text-gray-300">Luxury Design</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative fade-up">
+        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop" alt="Luxury Bag" class="rounded-[40px] shadow-2xl">
+
+        <div class="absolute -bottom-8 -left-8 glass p-6 rounded-3xl max-w-xs">
+          <h3 class="text-2xl font-semibold text-gold mb-2">Zariah Noir</h3>
+          <p class="text-gray-300 text-sm">
+            Dark luxury collection inspired by premium European aesthetics.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="py-16 section-gradient">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="glass rounded-[30px] p-8 lg:p-12 text-center">
+        <h2 class="text-4xl font-light mb-4">
+          Flash Offer Ends In
+        </h2>
+
+        <div id="countdown" class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10">
+          <div class="glass rounded-2xl p-6">
+            <div id="hours" class="text-5xl font-bold text-gold">24</div>
+            <p class="mt-2 text-gray-300">Hours</p>
+          </div>
+
+          <div class="glass rounded-2xl p-6">
+            <div id="minutes" class="text-5xl font-bold text-gold">00</div>
+            <p class="mt-2 text-gray-300">Minutes</p>
+          </div>
+
+          <div class="glass rounded-2xl p-6">
+            <div id="seconds" class="text-5xl font-bold text-gold">00</div>
+            <p class="mt-2 text-gray-300">Seconds</p>
+          </div>
+
+          <div class="glass rounded-2xl p-6">
+            <div id="stock" class="text-5xl font-bold text-red-400">17</div>
+            <p class="mt-2 text-gray-300">Items Left</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-24 bg-[#f5eee5] text-black">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Luxury Features</span>
+        <h2 class="text-5xl font-light mt-4">Why Women Love Zariah</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-white p-8 rounded-[30px] shadow-lg hover-lift text-center fade-up">
+          <i class="fa-solid fa-award text-5xl text-gold mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Premium Finish</h3>
+          <p class="text-gray-600">Luxury craftsmanship with elegant detailing and refined textures.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-[30px] shadow-lg hover-lift text-center fade-up">
+          <i class="fa-solid fa-shield-heart text-5xl text-gold mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Durable Build</h3>
+          <p class="text-gray-600">Built to last with premium materials suitable for daily use.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-[30px] shadow-lg hover-lift text-center fade-up">
+          <i class="fa-solid fa-truck-fast text-5xl text-gold mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Fast Delivery</h3>
+          <p class="text-gray-600">Quick shipping across Bangladesh with trusted courier partners.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-[30px] shadow-lg hover-lift text-center fade-up">
+          <i class="fa-solid fa-bag-shopping text-5xl text-gold mb-6"></i>
+          <h3 class="text-2xl font-semibold mb-4">Elegant Design</h3>
+          <p class="text-gray-600">Luxury-inspired minimalist design for modern fashion lovers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS SECTION -->
+  <section class="py-24 bg-[#f5eee5] text-black">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Signature Collections</span>
+        <h2 class="text-5xl font-light mt-4">Three Luxury Identities</h2>
+        <p class="max-w-3xl mx-auto text-gray-600 mt-6 text-lg">
+          Zariah Studio is not a single-style brand. Each collection is designed for a different personality, mood, and lifestyle.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+
+        <!-- ZARIAH NOIR -->
+        <div class="relative overflow-hidden rounded-[35px] min-h-[520px] group hover-lift fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1400&auto=format&fit=crop"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700"
+            alt="Zariah Noir"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+          <div class="absolute bottom-0 p-8 z-10">
+            <span class="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-gold mb-5">
+              Dark Luxury Collection
+            </span>
+
+            <h3 class="text-4xl text-white font-light mb-4 tracking-wide">
+              Zariah Noir
+            </h3>
+
+            <p class="text-gray-300 text-lg leading-relaxed mb-6">
+              Bold silhouettes, deep tones, and statement aesthetics crafted for women who want presence, confidence, and luxury energy.
+            </p>
+
+            <div class="flex items-center gap-3 text-gold text-sm tracking-[3px] uppercase">
+              <i class="fa-solid fa-crown"></i>
+              Dark • Bold • Luxury
+            </div>
+          </div>
+        </div>
+
+        <!-- ZARIAH ESSENCE -->
+        <div class="relative overflow-hidden rounded-[35px] min-h-[520px] group hover-lift fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?q=80&w=1400&auto=format&fit=crop"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700"
+            alt="Zariah Essence"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+          <div class="absolute bottom-0 p-8 z-10">
+            <span class="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-gold mb-5">
+              Everyday Premium Collection
+            </span>
+
+            <h3 class="text-4xl text-white font-light mb-4 tracking-wide">
+              Zariah Essence
+            </h3>
+
+            <p class="text-gray-300 text-lg leading-relaxed mb-6">
+              Elegant daily companions designed for modern women who prefer clean sophistication, comfort, and timeless beauty.
+            </p>
+
+            <div class="flex items-center gap-3 text-gold text-sm tracking-[3px] uppercase">
+              <i class="fa-solid fa-gem"></i>
+              Elegant • Premium • Everyday
+            </div>
+          </div>
+        </div>
+
+        <!-- ZARIAH ATELIER -->
+        <div class="relative overflow-hidden rounded-[35px] min-h-[520px] group hover-lift fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1400&auto=format&fit=crop"
+            class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700"
+            alt="Zariah Atelier"
+          >
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+
+          <div class="absolute bottom-0 p-8 z-10">
+            <span class="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/10 text-gold mb-5">
+              Exclusive Artisan Collection
+            </span>
+
+            <h3 class="text-4xl text-white font-light mb-4 tracking-wide">
+              Zariah Atelier
+            </h3>
+
+            <p class="text-gray-300 text-lg leading-relaxed mb-6">
+              Exclusive handcrafted luxury pieces inspired by boutique European fashion houses and artisan-level detailing.
+            </p>
+
+            <div class="flex items-center gap-3 text-gold text-sm tracking-[3px] uppercase">
+              <i class="fa-solid fa-star"></i>
+              Exclusive • Artisan • High-End
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="py-24 section-gradient">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Gallery</span>
+        <h2 class="text-5xl font-light mt-4">Luxury Collection Showcase</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- PRODUCT CARD 1 -->
+        <div class="bg-white/5 border border-white/10 rounded-[30px] overflow-hidden hover-lift group">
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+              alt="Zariah Noir Tote"
+            >
+
+            <div class="absolute top-5 left-5 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full text-sm text-gold border border-gold/30">
+              Zariah Noir
+            </div>
+          </div>
+
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-4 mb-4">
+              <div>
+                <div class="flex items-center justify-between gap-4 mb-2">
+                  <h3 class="text-3xl font-light text-white">Noir Luxe Tote</h3>
+                  <span class="text-xs tracking-[3px] uppercase bg-gold/20 text-gold px-3 py-2 rounded-full border border-gold/20">
+                    NOIR-01
+                  </span>
+                </div>
+                <p class="text-gray-400">Dark luxury statement handbag</p>
+              </div>
+
+              <div class="text-right">
+                <p class="text-gray-500 line-through text-sm">৳ 8,500</p>
+                <p class="text-3xl text-gold font-bold">৳ 6,500</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm mb-6">
+              <div class="glass rounded-xl p-3 text-center">
+                Forest Green
+              </div>
+
+              <div class="glass rounded-xl p-3 text-center">
+                Genuine Leather
+              </div>
+            </div>
+
+            <button
+              onclick="showProductDetails({
+                name: 'Noir Luxe Tote',
+                price: 6500,
+                oldPrice: '৳ 8,500',
+                collection: 'Zariah Noir',
+                material: '100% Genuine Leather with premium handcrafted finishing.',
+                color: 'Forest Green / Jet Black / Deep Espresso',
+                identity: 'Dark, bold, high-status luxury statement collection.',
+                use: 'Luxury events, executive styling, premium fashion looks.',
+                tagline: 'Built for women who carry confidence like luxury.',
+                code: 'NOIR-01',
+                image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop'
+              })"
+              class="w-full py-4 rounded-full gold-gradient text-black font-semibold hover:scale-[1.02] transition"
+            >
+              Order This Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- PRODUCT CARD 2 -->
+        <div class="bg-white/5 border border-white/10 rounded-[30px] overflow-hidden hover-lift group">
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+              alt="Zariah Essence"
+            >
+
+            <div class="absolute top-5 left-5 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full text-sm text-gold border border-gold/30">
+              Zariah Essence
+            </div>
+          </div>
+
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-4 mb-4">
+              <div>
+                <div class="flex items-center justify-between gap-4 mb-2">
+                  <h3 class="text-3xl font-light text-white">Essence Mini</h3>
+                  <span class="text-xs tracking-[3px] uppercase bg-gold/20 text-gold px-3 py-2 rounded-full border border-gold/20">
+                    ESSENCE-01
+                  </span>
+                </div>
+                <p class="text-gray-400">Elegant everyday luxury bag</p>
+              </div>
+
+              <div class="text-right">
+                <p class="text-gray-500 line-through text-sm">৳ 3,950</p>
+                <p class="text-3xl text-gold font-bold">৳ 2,450</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm mb-6">
+              <div class="glass rounded-xl p-3 text-center">
+                Sand Beige
+              </div>
+
+              <div class="glass rounded-xl p-3 text-center">
+                Soft Finish
+              </div>
+            </div>
+
+            <button
+              onclick="selectProduct('Essence Mini',2450,'Zariah Essence')"
+              class="w-full py-4 rounded-full gold-gradient text-black font-semibold hover:scale-[1.02] transition"
+            >
+              Order This Bag
+            </button>
+          </div>
+        </div>
+
+        <!-- PRODUCT CARD 3 -->
+        <div class="bg-white/5 border border-white/10 rounded-[30px] overflow-hidden hover-lift group">
+          <div class="relative overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1200&auto=format&fit=crop"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+              alt="Zariah Atelier"
+            >
+
+            <div class="absolute top-5 left-5 bg-black/60 backdrop-blur-md px-4 py-2 rounded-full text-sm text-gold border border-gold/30">
+              Zariah Atelier
+            </div>
+          </div>
+
+          <div class="p-6">
+            <div class="flex justify-between items-start gap-4 mb-4">
+              <div>
+                <div class="flex items-center justify-between gap-4 mb-2">
+                  <h3 class="text-3xl font-light text-white">Atelier Signature</h3>
+                  <span class="text-xs tracking-[3px] uppercase bg-gold/20 text-gold px-3 py-2 rounded-full border border-gold/20">
+                    ATELIER-01
+                  </span>
+                </div>
+                <p class="text-gray-400">Exclusive artisan luxury piece</p>
+              </div>
+
+              <div class="text-right">
+                <p class="text-gray-500 line-through text-sm">৳ 6,500</p>
+                <p class="text-3xl text-gold font-bold">৳ 4,250</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-sm mb-6">
+              <div class="glass rounded-xl p-3 text-center">
+                Mocha Brown
+              </div>
+
+              <div class="glass rounded-xl p-3 text-center">
+                Artisan Crafted
+              </div>
+            </div>
+
+            <button
+              onclick="selectProduct('Atelier Signature',4250,'Zariah Atelier')"
+              class="w-full py-4 rounded-full gold-gradient text-black font-semibold hover:scale-[1.02] transition"
+            >
+              Order This Bag
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+
+        <img onclick="openLightbox(this.src)" src="https://images.unsplash.com/photo-1606522754091-a3bbf9ad4cb3?q=80&w=1200&auto=format&fit=crop" class="rounded-[30px] cursor-pointer hover:scale-105 transition duration-300 aspect-square object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT DETAILS MODAL -->
+  <div id="productDetailsModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-[95] hidden items-center justify-center p-4 overflow-y-auto">
+
+    <div class="glass w-full max-w-5xl rounded-[35px] overflow-hidden border border-white/10 relative">
+
+      <button onclick="closeDetailsModal()" class="absolute top-6 right-6 z-20 text-4xl text-white hover:text-red-400 transition">
+        ×
+      </button>
+
+      <div class="grid lg:grid-cols-2">
+
+        <div class="relative h-full min-h-[500px]">
+          <img id="detailsImage" src="" class="w-full h-full object-cover">
+
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+
+          <div class="absolute bottom-8 left-8 z-10">
+            <span id="detailsCollection" class="inline-block px-4 py-2 rounded-full bg-black/50 backdrop-blur-md border border-white/10 text-gold mb-4">
+              Zariah Collection
+            </span>
+
+            <div class="flex flex-wrap items-center gap-4 mb-3">
+              <h2 id="detailsName" class="text-5xl font-light text-white"></h2>
+
+              <span id="detailsCode" class="px-4 py-2 rounded-full bg-gold/20 border border-gold/20 text-gold tracking-[3px] uppercase text-sm">
+                CODE
+              </span>
+            </div>
+            <p id="detailsTagline" class="text-gray-300 text-lg max-w-md"></p>
+          </div>
+        </div>
+
+        <div class="p-8 lg:p-10">
+
+          <div class="flex items-center justify-between mb-8">
+            <div>
+              <p class="text-gray-400 line-through text-lg" id="detailsOldPrice"></p>
+              <h3 class="text-5xl font-bold text-gold" id="detailsPrice"></h3>
+            </div>
+
+            <div class="glass px-5 py-3 rounded-2xl text-center">
+              <p class="text-sm text-gray-400">Starting From</p>
+              <p class="text-xl font-semibold text-white">Luxury Line</p>
+            </div>
+          </div>
+
+          <div class="space-y-5 mb-10">
+
+            <div class="glass rounded-2xl p-5 flex items-start gap-4">
+              <i class="fa-solid fa-gem text-gold text-2xl mt-1"></i>
+              <div>
+                <h4 class="text-xl mb-1">Material</h4>
+                <p id="detailsMaterial" class="text-gray-300"></p>
+              </div>
+            </div>
+
+            <div class="glass rounded-2xl p-5 flex items-start gap-4">
+              <i class="fa-solid fa-palette text-gold text-2xl mt-1"></i>
+              <div>
+                <h4 class="text-xl mb-1">Color Palette</h4>
+                <p id="detailsColor" class="text-gray-300"></p>
+              </div>
+            </div>
+
+            <div class="glass rounded-2xl p-5 flex items-start gap-4">
+              <i class="fa-solid fa-crown text-gold text-2xl mt-1"></i>
+              <div>
+                <h4 class="text-xl mb-1">Luxury Identity</h4>
+                <p id="detailsIdentity" class="text-gray-300"></p>
+              </div>
+            </div>
+
+            <div class="glass rounded-2xl p-5 flex items-start gap-4">
+              <i class="fa-solid fa-bag-shopping text-gold text-2xl mt-1"></i>
+              <div>
+                <h4 class="text-xl mb-1">Perfect For</h4>
+                <p id="detailsUse" class="text-gray-300"></p>
+              </div>
+            </div>
+          </div>
+
+          <button onclick="openModal()" class="w-full py-5 rounded-full gold-gradient text-black text-xl font-bold hover:scale-[1.02] transition">
+            Order This Collection
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE -->
+  <section class="py-24 section-gradient">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Why Choose Us</span>
+        <h2 class="text-5xl font-light mt-4">Luxury With Confidence</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="glass p-8 rounded-[30px] hover-lift fade-up">
+          <i class="fa-solid fa-certificate text-4xl text-gold mb-6"></i>
+          <h3 class="text-2xl mb-4">Verified Quality</h3>
+          <p class="text-gray-300">Every product goes through strict quality inspection before delivery.</p>
+        </div>
+
+        <div class="glass p-8 rounded-[30px] hover-lift fade-up">
+          <i class="fa-solid fa-user-shield text-4xl text-gold mb-6"></i>
+          <h3 class="text-2xl mb-4">Trusted Brand</h3>
+          <p class="text-gray-300">Loved by fashion-conscious women across Bangladesh.</p>
+        </div>
+
+        <div class="glass p-8 rounded-[30px] hover-lift fade-up">
+          <i class="fa-solid fa-gift text-4xl text-gold mb-6"></i>
+          <h3 class="text-2xl mb-4">Perfect Gift</h3>
+          <p class="text-gray-300">Elegant packaging suitable for birthdays, weddings, and special occasions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="py-24 bg-[#f5eee5] text-black">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Delivery Information</span>
+        <h2 class="text-5xl font-light mt-4">Shipping & COD</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+
+        <div class="bg-white p-10 rounded-[30px] shadow-lg hover-lift text-center">
+          <i class="fa-solid fa-city text-5xl text-gold mb-6"></i>
+          <h3 class="text-3xl font-semibold mb-4">Inside Dhaka</h3>
+          <p class="text-5xl font-bold text-luxuryGreen mb-4">৳ 60</p>
+          <p class="text-gray-600">Fast delivery within Dhaka city.</p>
+        </div>
+
+        <div class="bg-white p-10 rounded-[30px] shadow-lg hover-lift text-center">
+          <i class="fa-solid fa-road text-5xl text-gold mb-6"></i>
+          <h3 class="text-3xl font-semibold mb-4">Outside Dhaka</h3>
+          <p class="text-5xl font-bold text-luxuryGreen mb-4">৳ 120</p>
+          <p class="text-gray-600">Nationwide courier delivery available.</p>
+        </div>
+
+        <div class="bg-white p-10 rounded-[30px] shadow-lg hover-lift text-center">
+          <i class="fa-solid fa-money-bill-wave text-5xl text-gold mb-6"></i>
+          <h3 class="text-3xl font-semibold mb-4">Cash on Delivery</h3>
+          <p class="text-xl text-gray-600">Pay after receiving your product safely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BADGES -->
+  <section class="py-20 section-gradient">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="glass rounded-[25px] p-8 text-center">
+          <i class="fa-solid fa-lock text-5xl text-gold mb-4"></i>
+          <h3 class="text-xl">Secure Payment</h3>
+        </div>
+
+        <div class="glass rounded-[25px] p-8 text-center">
+          <i class="fa-solid fa-wallet text-5xl text-gold mb-4"></i>
+          <h3 class="text-xl">Cash on Delivery</h3>
+        </div>
+
+        <div class="glass rounded-[25px] p-8 text-center">
+          <i class="fa-solid fa-truck text-5xl text-gold mb-4"></i>
+          <h3 class="text-xl">Fast Delivery</h3>
+        </div>
+
+        <div class="glass rounded-[25px] p-8 text-center">
+          <i class="fa-solid fa-badge-check text-5xl text-gold mb-4"></i>
+          <h3 class="text-xl">Verified Product</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="reviews" class="py-24 bg-[#f5eee5] text-black">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">Testimonials</span>
+        <h2 class="text-5xl font-light mt-4">What Customers Say</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-[30px] p-8 shadow-xl hover-lift">
+          <div class="text-gold text-xl mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6">
+            "The quality is absolutely premium. I received so many compliments after using the Zariah Noir collection."
+          </p>
+
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-gray-200"></div>
+            <div>
+              <h4 class="font-semibold">Nusrat Jahan</h4>
+              <p class="text-sm text-gray-500">Dhaka</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-[30px] p-8 shadow-xl hover-lift">
+          <div class="text-gold text-xl mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6">
+            "Elegant packaging and fast delivery. The bag looks even better in real life than the pictures."
+          </p>
+
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-gray-200"></div>
+            <div>
+              <h4 class="font-semibold">Farzana Rahman</h4>
+              <p class="text-sm text-gray-500">Chittagong</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-[30px] p-8 shadow-xl hover-lift">
+          <div class="text-gold text-xl mb-4">★★★★★</div>
+          <p class="text-gray-600 mb-6">
+            "Finally found a luxury brand in Bangladesh that actually feels premium. Highly recommended."
+          </p>
+
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-full bg-gray-200"></div>
+            <div>
+              <h4 class="font-semibold">Mim Akter</h4>
+              <p class="text-sm text-gray-500">Sylhet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-24 section-gradient">
+    <div class="max-w-5xl mx-auto px-4">
+
+      <div class="text-center mb-16 fade-up">
+        <span class="text-gold uppercase tracking-[4px]">FAQ</span>
+        <h2 class="text-5xl font-light mt-4">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-6">
+
+        <div class="glass rounded-[25px] overflow-hidden">
+          <button class="faq-btn w-full flex justify-between items-center p-6 text-left text-xl">
+            Do you offer Cash on Delivery?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-content px-6 text-gray-300">
+            <p class="pb-6">Yes, Cash on Delivery is available all over Bangladesh.</p>
+          </div>
+        </div>
+
+        <div class="glass rounded-[25px] overflow-hidden">
+          <button class="faq-btn w-full flex justify-between items-center p-6 text-left text-xl">
+            How long does delivery take?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-content px-6 text-gray-300">
+            <p class="pb-6">Inside Dhaka delivery takes 1-2 days and outside Dhaka takes 2-5 days.</p>
+          </div>
+        </div>
+
+        <div class="glass rounded-[25px] overflow-hidden">
+          <button class="faq-btn w-full flex justify-between items-center p-6 text-left text-xl">
+            What materials are used?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-content px-6 text-gray-300">
+            <p class="pb-6">We use premium vegan and genuine leather depending on the collection.</p>
+          </div>
+        </div>
+
+        <div class="glass rounded-[25px] overflow-hidden">
+          <button class="faq-btn w-full flex justify-between items-center p-6 text-left text-xl">
+            Can I exchange the product?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-content px-6 text-gray-300">
+            <p class="pb-6">Yes, exchange is available for manufacturing issues within 48 hours.</p>
+          </div>
+        </div>
+
+        <div class="glass rounded-[25px] overflow-hidden">
+          <button class="faq-btn w-full flex justify-between items-center p-6 text-left text-xl">
+            How can I contact support?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-content px-6 text-gray-300">
+            <p class="pb-6">You can contact us through WhatsApp or Facebook anytime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16 bg-black text-center">
+    <h2 class="text-4xl tracking-[8px] mb-3">ZARIAH</h2>
+    <p class="text-gold tracking-[5px] mb-8">STUDIO</p>
+
+    <div class="flex justify-center gap-6 text-2xl mb-8">
+      <a href="https://www.facebook.com/zariah.studioo" target="_blank" class="hover:text-gold transition">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a href="https://wa.me/8801642779056" target="_blank" class="hover:text-gold transition">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <p class="text-gray-500">© 2026 Zariah Studio. All Rights Reserved.</p>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/8801642779056" target="_blank" class="fixed bottom-24 right-5 w-16 h-16 rounded-full bg-green-500 flex items-center justify-center text-white text-3xl shadow-2xl z-50 hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- MOBILE ORDER BUTTON -->
+  <div class="md:hidden fixed bottom-0 left-0 w-full bg-black/80 backdrop-blur-lg p-4 z-50 border-t border-white/10">
+    <button onclick="openModal()" class="w-full py-4 rounded-full gold-gradient text-black text-lg font-bold">
+      Order Now
+    </button>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox fixed inset-0 bg-black/90 z-[90] items-center justify-center p-6">
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-4xl text-white">×</button>
+    <img id="lightboxImage" src="" class="max-w-full max-h-full rounded-3xl">
+  </div>
+
+  <!-- ORDER MODAL -->
+  <div id="orderModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-[100] hidden items-center justify-center p-4 overflow-y-auto">
+
+    <div class="glass w-full max-w-3xl rounded-[35px] p-8 relative border border-white/10">
+
+      <button onclick="closeModal()" class="absolute top-6 right-6 z-[120] w-12 h-12 rounded-full bg-black/60 backdrop-blur-md border border-white/10 flex items-center justify-center text-3xl text-white hover:text-red-400 hover:bg-red-500/20 transition">
+        ×
+      </button>
+
+      <h2 class="text-4xl font-light mb-8 text-center">
+        Complete Your Order
+      </h2>
+
+      <form id="orderForm" class="space-y-6">
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <div>
+            <label class="block mb-2">Product Name</label>
+            <input type="text" id="productName" value="Zariah Luxury Collection" readonly class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+          </div>
+
+          <div>
+            <label class="block mb-2">Product Price</label>
+            <input type="text" id="productPrice" value="2950" readonly class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <div>
+            <label class="block mb-2">Quantity</label>
+            <div class="flex items-center">
+              <button type="button" onclick="changeQty(-1)" class="w-12 h-12 bg-white/10 rounded-l-xl">-</button>
+              <input type="number" id="quantity" value="1" min="1" class="w-full text-center bg-white/10 border-y border-white/10 py-3 outline-none">
+              <button type="button" onclick="changeQty(1)" class="w-12 h-12 bg-white/10 rounded-r-xl">+</button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block mb-2">Color</label>
+            <select id="color" class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+              <option>Forest Green</option>
+              <option>Jet Black</option>
+              <option>Mocha Brown</option>
+              <option>Sand Beige</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <div>
+            <label class="block mb-2">Collection</label>
+            <select id="size" class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+              <option>Zariah Noir</option>
+              <option>Zariah Essence</option>
+              <option>Zariah Atelier</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block mb-2">Shipping Method</label>
+            <div class="space-y-2">
+              <label class="flex items-center gap-3">
+                <input type="radio" name="shipping" value="60" checked>
+                Inside Dhaka (৳60)
+              </label>
+
+              <label class="flex items-center gap-3">
+                <input type="radio" name="shipping" value="120">
+                Outside Dhaka (৳120)
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <div>
+            <label class="block mb-2">Shipping Cost</label>
+            <input type="text" id="shippingCost" value="60" readonly class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+          </div>
+
+          <div>
+            <label class="block mb-2">Total Price</label>
+            <input type="text" id="totalPrice" value="3010" readonly class="w-full bg-gold text-black font-bold text-xl rounded-xl px-4 py-3 outline-none">
+          </div>
+        </div>
+
+        <div>
+          <label class="block mb-2">Customer Name</label>
+          <input type="text" id="customerName" required class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+        </div>
+
+        <div>
+          <label class="block mb-2">Phone Number</label>
+          <input type="tel" id="phone" required placeholder="01XXXXXXXXX" class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none">
+          <p id="phoneError" class="text-red-400 text-sm mt-2 hidden">Please enter a valid Bangladesh phone number.</p>
+        </div>
+
+        <div>
+          <label class="block mb-2">Full Address</label>
+          <textarea id="address" required rows="4" class="w-full bg-white/10 border border-white/10 rounded-xl px-4 py-3 outline-none"></textarea>
+        </div>
+
+        <div>
+          <label class="block mb-3">Payment Method</label>
+
+          <div class="grid md:grid-cols-3 gap-4">
+            <label class="glass rounded-xl p-4 flex items-center gap-3 cursor-pointer">
+              <input type="radio" name="payment" checked value="Cash On Delivery">
+              Cash On Delivery
+            </label>
+
+            <label class="glass rounded-xl p-4 flex items-center gap-3 cursor-pointer">
+              <input type="radio" name="payment" value="bKash">
+              bKash
+            </label>
+
+            <label class="glass rounded-xl p-4 flex items-center gap-3 cursor-pointer">
+              <input type="radio" name="payment" value="Nagad">
+              Nagad
+            </label>
+          </div>
+        </div>
+
+        <button id="submitBtn" type="submit" class="w-full py-4 rounded-full gold-gradient text-black font-bold text-lg hover:scale-[1.02] transition">
+          Confirm Order
+        </button>
+
+        <div id="successMessage" class="hidden text-center bg-green-500/20 border border-green-500 rounded-2xl p-4 text-green-300">
+          Order submitted successfully! We will contact you shortly.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+
+    // FACEBOOK PIXEL PLACEHOLDER
+    // Replace YOUR_PIXEL_ID with your actual Facebook Pixel ID
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+
+    // MOBILE MENU
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // PRODUCT DETAILS SYSTEM
+    let currentProductPrice = 6500;
+
+    function showProductDetails(product) {
+
+      document.getElementById('detailsImage').src = product.image;
+      document.getElementById('detailsCollection').innerText = product.collection;
+      document.getElementById('detailsName').innerText = product.name;
+      document.getElementById('detailsTagline').innerText = product.tagline;
+      document.getElementById('detailsCode').innerText = product.code;
+      document.getElementById('detailsOldPrice').innerText = product.oldPrice;
+      document.getElementById('detailsPrice').innerText = `৳ ${product.price}`;
+      document.getElementById('detailsMaterial').innerText = product.material;
+      document.getElementById('detailsColor').innerText = product.color;
+      document.getElementById('detailsIdentity').innerText = product.identity;
+      document.getElementById('detailsUse').innerText = product.use;
+
+      document.getElementById('productName').value = product.name;
+      document.getElementById('productPrice').value = product.price;
+      document.getElementById('size').value = product.collection;
+
+      currentProductPrice = product.price;
+      updatePrice();
+
+      document.getElementById('productDetailsModal').classList.remove('hidden');
+      document.getElementById('productDetailsModal').classList.add('flex');
+    }
+
+    function closeDetailsModal() {
+      document.getElementById('productDetailsModal').classList.add('hidden');
+      document.getElementById('productDetailsModal').classList.remove('flex');
+    }
+
+    // MODAL
+    const orderModal = document.getElementById('orderModal');
+
+    function openModal() {
+      orderModal.classList.remove('hidden');
+      orderModal.classList.add('flex');
+      fbq('track', 'AddToCart');
+    }
+
+    function closeModal() {
+      orderModal.classList.add('hidden');
+      orderModal.classList.remove('flex');
+    }
+
+    // LIGHTBOX
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+
+    function openLightbox(src) {
+      lightbox.classList.add('active');
+      lightboxImage.src = src;
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+    }
+
+    // FAQ ACCORDION
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+
+        if(content.style.maxHeight) {
+          content.style.maxHeight = null;
+        } else {
+          content.style.maxHeight = content.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // ANIMATIONS
+    const fadeElements = document.querySelectorAll('.fade-up');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    fadeElements.forEach(el => observer.observe(el));
+
+    // COUNTDOWN TIMER
+    let totalSeconds = 86400;
+
+    setInterval(() => {
+      totalSeconds--;
+
+      const hours = Math.floor(totalSeconds / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+
+      document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+      document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+      document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+    }, 1000);
+
+    // RANDOM STOCK COUNTER
+    setInterval(() => {
+      const stock = document.getElementById('stock');
+      let currentStock = parseInt(stock.innerText);
+
+      if(currentStock > 5 && Math.random() > 0.7) {
+        stock.innerText = currentStock - 1;
+      }
+    }, 10000);
+
+    // ORDER FORM
+    const quantityInput = document.getElementById('quantity');
+    const shippingInputs = document.querySelectorAll('input[name="shipping"]');
+    const shippingCostInput = document.getElementById('shippingCost');
+    const totalPriceInput = document.getElementById('totalPrice');
+
+    function updatePrice() {
+      const price = currentProductPrice;
+      const quantity = parseInt(quantityInput.value);
+      const shipping = parseInt(document.querySelector('input[name="shipping"]:checked').value);
+
+      shippingCostInput.value = shipping;
+      totalPriceInput.value = (price * quantity) + shipping;
+    }
+
+    function changeQty(amount) {
+      let current = parseInt(quantityInput.value);
+      current += amount;
+
+      if(current < 1) current = 1;
+
+      quantityInput.value = current;
+      updatePrice();
+    }
+
+    quantityInput.addEventListener('input', updatePrice);
+
+    shippingInputs.forEach(input => {
+      input.addEventListener('change', updatePrice);
+    });
+
+    // FORM SUBMISSION
+    const orderForm = document.getElementById('orderForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const successMessage = document.getElementById('successMessage');
+    const phoneError = document.getElementById('phoneError');
+
+    orderForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const phone = document.getElementById('phone').value.trim();
+      const bdPhoneRegex = /^(?:\+88|88)?01[3-9]\d{8}$/;
+
+      if(!bdPhoneRegex.test(phone)) {
+        phoneError.classList.remove('hidden');
+        return;
+      }
+
+      phoneError.classList.add('hidden');
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `
+        <span class="flex items-center justify-center gap-3">
+          <i class="fa-solid fa-spinner fa-spin"></i>
+          Processing Order...
+        </span>
+      `;
+
+      const formData = {
+        productName: document.getElementById('productName').value,
+        productPrice: document.getElementById('productPrice').value,
+        quantity: quantityInput.value,
+        color: document.getElementById('color').value,
+        collection: document.getElementById('size').value,
+        shippingMethod: document.querySelector('input[name="shipping"]:checked').nextSibling.textContent.trim(),
+        shippingCost: shippingCostInput.value,
+        totalPrice: totalPriceInput.value,
+        customerName: document.getElementById('customerName').value,
+        phone: phone,
+        address: document.getElementById('address').value,
+        paymentMethod: document.querySelector('input[name="payment"]:checked').value
+      };
+
+      // FACEBOOK PIXEL PURCHASE EVENT
+      fbq('track', 'Purchase', {
+        value: formData.totalPrice,
+        currency: 'BDT'
+      });
+
+      // GOOGLE FORM INTEGRATION
+      // Replace YOUR_GOOGLE_FORM_ACTION_URL
+      // Replace entry.xxxxxxx with your actual field IDs
+
+      try {
+
+        await fetch('YOUR_GOOGLE_FORM_ACTION_URL', {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded'
+          },
+          body: new URLSearchParams({
+            'entry.111111111': formData.productName,
+            'entry.222222222': formData.quantity,
+            'entry.333333333': formData.color,
+            'entry.444444444': formData.collection,
+            'entry.555555555': formData.shippingMethod,
+            'entry.666666666': formData.shippingCost,
+            'entry.777777777': formData.totalPrice,
+            'entry.888888888': formData.customerName,
+            'entry.999999999': formData.phone,
+            'entry.101010101': formData.address,
+            'entry.121212121': formData.paymentMethod
+          })
+        });
+
+      } catch(error) {
+        console.log(error);
+      }
+
+      // TELEGRAM BOT INTEGRATION
+      // Replace YOUR_BOT_TOKEN and YOUR_CHAT_ID
+
+      const telegramMessage = `
+🛍️ NEW ORDER - ZARIAH STUDIO
+
+📦 Product: ${formData.productName}
+💰 Price: ৳${formData.productPrice}
+🔢 Quantity: ${formData.quantity}
+🎨 Color: ${formData.color}
+👜 Collection: ${formData.collection}
+🚚 Shipping: ${formData.shippingMethod}
+💵 Shipping Cost: ৳${formData.shippingCost}
+🧾 Total: ৳${formData.totalPrice}
+
+👤 Customer: ${formData.customerName}
+📞 Phone: ${formData.phone}
+📍 Address: ${formData.address}
+💳 Payment: ${formData.paymentMethod}
+      `;
+
+      try {
+        await fetch(`https://api.telegram.org/botYOUR_BOT_TOKEN/sendMessage`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({
+            chat_id: 'YOUR_CHAT_ID',
+            text: telegramMessage
+          })
+        });
+      } catch(error) {
+        console.log(error);
+      }
+
+      successMessage.classList.remove('hidden');
+      orderForm.reset();
+      updatePrice();
+
+      submitBtn.innerHTML = 'Order Submitted Successfully';
+
+      setTimeout(() => {
+        closeModal();
+
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Confirm Order';
+        successMessage.classList.add('hidden');
+      }, 3000);
+    });
+
+    // INITIATE CHECKOUT TRACKING
+    document.querySelectorAll('input, textarea, select').forEach(field => {
+      field.addEventListener('focus', () => {
+        fbq('track', 'InitiateCheckout');
+      }, { once: true });
+    });
+
+    // HERO VIEW TRACKING
+    window.addEventListener('load', () => {
+      fbq('track', 'ViewContent');
+    });
+
+  </script>
+</body>
+</html>
+```
